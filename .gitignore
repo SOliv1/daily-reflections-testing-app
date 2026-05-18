@@ -1,0 +1,64 @@
+# Node and React
+node_modules/
+build/
+dist/
+.env
+.env.*
+
+# System files
+.DS_Store
+Thumbs.db
+*.log
+
+# VS Code
+.vscode/
+
+# OS/user files
+.cache/
+.cloudinary/
+.codex/
+.config/
+.copilot/
+.crossnote/
+.dbclient/
+.gitconfig
+.gnupg/
+.lesshst
+.node_repl_history
+.redhat/
+.sbx-denybin/
+.th-client/
+.vs-kubernetes/
+.vscode-shared/
+.wakatime.cfg
+.wakatime/
+AppData/
+Contacts/
+Dev/
+Downloads/
+Favorites/
+Links/
+Music/
+NTUSER.dat*
+OneDrive/
+Postman/
+Searches/
+Videos/
+
+# Project-specific
+/test/
+*.test.js
+
+# Ignore package files outside project root
+../package-lock.json
+../package.json
+
+# Ignore everything outside project root
+../*
+!/
+!/src/
+!/public/
+!/package.json
+!/package-lock.json
+!/.gitignore
+!/README.md
